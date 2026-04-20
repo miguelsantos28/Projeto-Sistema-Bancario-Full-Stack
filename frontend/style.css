@@ -1,0 +1,91 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8; /* fundo suave */
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+}
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 10px;
+}
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+section h2 {
+    margin-bottom: 15px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border 0.2s;
+}
+.campo input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.botao {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.botao:hover {
+    background-color: #0056b3;
+}
+
+
+#resultado,
+#resultado_buscar,
+#resultado_listar,
+#resultado_depositar,
+#resultado_sacar,
+#resultado_transferir {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #f1f1f1;
+}
+.sucesso {
+    color: green;
+    font-weight: bold;
+}
+
+.erro {
+    color: red;
+    font-weight: bold;
+}

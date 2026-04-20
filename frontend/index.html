@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sistema Bancário</title>
+</head>
+<body>
+    <h1>Sistema Bancário</h1>
+    <main>
+        <section>
+            <h2>Criar Conta</h2>
+            <form id="form_criar_conta">
+                <div class="campo">
+                <label for="nome">Nome</label>
+                <input type = "text" id = "nome" name="nome" required placeholder="Digite o nome">
+                </div>
+                <div class="campo">
+                <label for="saldo">Saldo</label>
+                <input type = "number" min="0" step="0.01" id="saldo" name="saldo" required placeholder="Digite o saldo inicial">
+                </div>
+                <button type="submit" class="botao">Criar Conta</button>
+                <div id = "resultado"></div>
+            </form>
+        </section>
+        <section>
+            <h2>Buscar conta</h2>
+            <form id="form_buscar_conta">
+                <div class="campo">
+                <label for="id">ID</label>
+                <input type = "text" id = "id" name="id" required placeholder="Digite o id">
+                </div>
+                <button type="submit" class="botao">Buscar Conta</button>
+            </form>
+            <div id = "resultado_buscar"></div>
+        </section>
+        <section>
+            <h2>Listar Contas</h2>
+                <button id="listar" class="botao">Listar Conta</button>
+                <div id = "resultado_listar"></div>
+            </section>
+        <section>
+            <h2>Depositar</h2>
+            <form id="form_depositar">
+                <div class="campo">
+                <label for="id">Id</label>
+                <input type = "text" id = "id_depositar" name="id_depositar" required placeholder="Digite o id">
+                </div>
+                <div class="campo">
+                <label for="saldo">Valor</label>
+                <input type = "number" min="0" step="0.01" id="valor" name="valor" required placeholder="Digite o valor a depositar">
+                </div>
+                <button type="submit" class="botao">Depositar</button>
+            </form>
+            <div id = "resultado_depositar"></div>
+        </section>
+        <section>
+            <h2>Sacar</h2>
+            <form id="form_sacar">
+                <div class="campo">
+                <label for="id">Id</label>
+                <input type = "text" id = "id_sacar" name="id_sacar" required placeholder="Digite o id">
+                </div>
+                <div class="campo">
+                <label for="valor_sacar">Valor</label>
+                <input type = "number" min="0" step="0.01" id="valor_sacar" name="valor_sacar" required placeholder="Digite o valor a sacar">
+                </div>
+                <button type="submit" class="botao">Sacar</button>
+            </form>
+            <div id = "resultado_sacar"></div>
+        </section>
+        <section>
+            <h2>Transferir</h2>
+            <form id="form_transferir">
+                <div class="campo">
+                <label for="id_origem">Id do remetente</label>
+                <input type = "text" id = "id_origem" name="id_origem" required placeholder="Digite o id de origem">
+                </div>
+                <div class="campo">
+                <label for="id_destino">Id do destinatário</label>
+                <input type = "text" id="id_destino" name="id_destino" required placeholder="Digite o id de destino">
+                </div>
+                <div class="campo">
+                <label for="valor_transferir">Valor</label>
+                <input type = "number" min="0.01" step="0.01" id="valor_transferir" name="valor_transferir" required placeholder="Digite o valor a transferir">
+                </div>
+                <button type="submit" class="botao">Transferir</button>
+            </form>
+            <div id = "resultado_transferir"></div>
+        </section>
+    </main>
+   <script src="scripts.js"></script>
+</body>
+</html>
