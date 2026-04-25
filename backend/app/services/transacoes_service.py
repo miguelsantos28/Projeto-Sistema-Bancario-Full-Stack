@@ -1,7 +1,7 @@
 from app.services.contas_service import buscar_conta
 from app.database.db import conectar
-
-def depositar(id_conta, valor):
+from uuid import UUID
+def depositar(id_conta: UUID, valor):
     conn = conectar()
     cursor = conn.cursor()
 
@@ -33,7 +33,7 @@ def depositar(id_conta, valor):
         "saldo": conta_atualizada[2]
     }
 
-def sacar(id_conta, valor):
+def sacar(id_conta: UUID, valor):
     conn = conectar()
     cursor = conn.cursor()
 
@@ -68,7 +68,7 @@ def sacar(id_conta, valor):
         "saldo": conta_atualizada[2]
     }
 
-def transferir(id_origem, id_destino, valor):
+def transferir(id_origem: UUID, id_destino: UUID, valor):
     conn = conectar()
     cursor = conn.cursor()
 

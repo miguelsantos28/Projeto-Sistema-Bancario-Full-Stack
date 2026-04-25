@@ -1,5 +1,6 @@
 import uuid
 from app.database.db import conectar
+from uuid import UUID
 
 def criar_conta(nome, saldo):
     conn = conectar()
@@ -21,7 +22,7 @@ def criar_conta(nome, saldo):
     conn.close()
     return conta
 
-def buscar_conta(id_conta):
+def buscar_conta(id_conta: UUID):
     conn = conectar()
     cursor = conn.cursor()
     cursor.execute(
