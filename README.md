@@ -1,5 +1,7 @@
 # Sistema Bancário
 
+Projeto criado para entender na prática os desafios de manter consistência de dados em operações financeiras: uma transferência, por exemplo, precisa debitar de uma conta e creditar em outra de forma atômica — se uma das duas partes falhar, a outra não pode acontecer. O sistema cobre criação de conta, depósito, saque e transferência entre contas, com um frontend simples consumindo a API para testar o fluxo completo.
+
 Projeto de um sistema bancário simples com integração entre frontend e backend.
 
 ## Tecnologias
